@@ -1,6 +1,6 @@
 {
   "name": "com.username.mylibrary",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "displayName": "My Library",
   "description": "Reusable Unity utility library.",
   "unity": "2021.3",
