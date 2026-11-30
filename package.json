@@ -1,0 +1,10 @@
+{
+  "name": "com.username.mylibrary",
+  "version": "1.0.0",
+  "displayName": "My Library",
+  "description": "Reusable Unity utility library.",
+  "unity": "2021.3",
+  "author": {
+    "name": "Your Name"
+  }
+}
